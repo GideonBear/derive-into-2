@@ -10,20 +10,6 @@
         "* * * * 1",
     ],
     maxMajorIncrement: 0,
-    customManagers: [
-        {
-            customType: "regex",
-            managerFilePatterns: [
-                "/(^|/)rust-toolchain\\.toml?$/",
-            ],
-            matchStrings: [
-                "channel\\s*=\\s*\"(?<currentValue>\\d+\\.\\d+(\\.\\d+)?)\"",
-            ],
-            depNameTemplate: "rust",
-            packageNameTemplate: "rust-lang/rust",
-            datasourceTemplate: "github-tags",
-        },
-    ],
     packageRules: [
         {
             matchManagers: [
